@@ -44,7 +44,7 @@ Get from clone to running app in a few commands:
 
 ```bash
 git clone https://github.com/vybenetwork/solana-trades-api.git
-cd solana-historical-trade-data-api
+cd solana-trades-api
 npm install
 cp .env.example .env
 # Edit .env and set VYBE_API_KEY=your_api_key_here
@@ -289,7 +289,7 @@ All Vybe requests are made through a shared client (`src/api/index.ts`) with sen
 
 ```bash
 git clone https://github.com/vybenetwork/solana-trades-api.git
-cd solana-historical-trade-data-api
+cd solana-trades-api
 ```
 
 ### 2. Install dependencies
@@ -330,7 +330,7 @@ The console will print a **Cloudflare Tunnel URL** (e.g. `https://xxx.trycloudfl
 ## Project Structure
 
 ```text
-solana-historical-trade-data-api/
+solana-trades-api/
 ├── .env.example           # Copy to .env, fill in VYBE_API_KEY (and optional SOLANA_RPC_URL, PORT, TUNNEL)
 ├── .nvmrc                 # Node version (if present)
 ├── tsconfig.json          # TypeScript config for backend

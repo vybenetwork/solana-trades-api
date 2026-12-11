@@ -1,0 +1,78 @@
+# Solana Trades API
+
+> This file is the text of the site in one place. For the short index, use llms.txt.
+
+> Query and export historical Solana trades with the Vybe Solana API: SPL and Token-2022 filters for programs, markets, quote mints, wallets and CSV exports.
+
+# Solana Trades API
+Source: https://solana-trades-api.vybenetwork.com/
+
+Query and export historical Solana trades with the Vybe Solana API: SPL and Token-2022 filters for programs, markets, quote mints, wallets and CSV exports.
+
+VybeTrade history
+
+## Filter and export historical Solana trades
+
+Free demo of trade endpoints. Filter by mint, wallet, program, market, or quote mint, then page the rows and export as CSV.
+
+Programs are labeled, and wallets can match holder names. A free API key on Vybe is enough to start. Paid plans raise the rate limit.
+
+### Endpoints Used:
+
+- Historical Trades API `GET /v4/trades`
+
+- Token Details API `GET /v4/tokens/{mintAddress}`
+
+- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders`
+
+- Labeled Programs API `GET /v4/programs/labeled-program-accounts`
+
+### Trade filters
+
+Mint, wallet, program, market, and quote mint narrow the query.
+
+### Program labels
+
+Program addresses in the rows are matched to known account labels.
+
+### Holder names
+
+Wallets in the trades can take a name from that mint's top holders.
+
+### CSV export
+
+The trades loaded for the current filters export as CSV.
+
+Also answered here
+
+### Which filters does the trade query take?
+
+Mint, wallet, program, market, and quote mint, then page and export the rows that loaded.
+
+### How do I get a Vybe API key?
+
+Generate a free API key on Vybe. A free key starts your first calls. Paid plans raise the rate limit.
+
+### Is Historical Trades on the free plan?
+
+Yes. The Free plan includes Historical Trades, the lowest tier. A free key can call it.
+
+## Remote Filters
+
+## Token Stats & Metadata
+
+## Local Filters (No Refetch)
+
+### Global
+
+### Per-quote mint (min/max size, spam filter)
+
+## Trades Summary
+
+### Programs (Top 5)
+
+### Markets / Pools (Top 5)
+
+### Quote mints (Top 5)
+
+## Trades

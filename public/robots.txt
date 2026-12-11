@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://solana-trades-api.vybenetwork.com/sitemap.xml
 # LLM Information: https://solana-trades-api.vybenetwork.com/llms.txt
+# LLM Full: https://solana-trades-api.vybenetwork.com/llms-full.txt

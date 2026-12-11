@@ -9,7 +9,7 @@ Source: https://solana-trades-api.vybenetwork.com/
 
 Query and export historical Solana trades with the Vybe Solana API: SPL and Token-2022 filters for programs, markets, quote mints, wallets and CSV exports.
 
-VybeTrade history
+Vybe Trade history
 
 ## Filter and export historical Solana trades
 
@@ -19,13 +19,13 @@ Programs are labeled, and wallets can match holder names. A free API key on Vybe
 
 ### Endpoints Used:
 
-- Historical Trades API `GET /v4/trades`
+- Historical Trades API `GET /v4/trades``
 
-- Token Details API `GET /v4/tokens/{mintAddress}`
+- Token Details API `GET /v4/tokens/{mintAddress}``
 
-- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders`
+- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders``
 
-- Labeled Programs API `GET /v4/programs/labeled-program-accounts`
+- Labeled Programs API `GET /v4/programs/labeled-program-accounts``
 
 ### Trade filters
 

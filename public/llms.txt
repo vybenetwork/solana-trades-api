@@ -29,8 +29,3 @@ The demo page is free to use. Historical Trades is on the Free plan, the lowest 
 - [Token Details API](https://docs.vybenetwork.com/reference/get_token_details_v4.md)
 - [Top Token Holders API](https://docs.vybenetwork.com/reference/get_top_holders_v4.md)
 - [Labeled Programs API](https://docs.vybenetwork.com/reference/get_known_program_accounts_v4.md)
-
-## Markdown
-
-- [Home](https://solana-trades-api.vybenetwork.com/index.md): Markdown version of this page.
-- [Full content](https://solana-trades-api.vybenetwork.com/llms-full.txt): This page and its docs links in one file.

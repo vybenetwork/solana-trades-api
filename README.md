@@ -12,7 +12,7 @@
 
 This repository demonstrates how to use the Vybe Solana historical trade data API to fetch, filter, and analyze on-chain trade history for any Token-2022 or SPL token. It includes a production-ready Node.js backend and a modern frontend that show how to integrate Vybe’s /v4/trades and related endpoints to explore programs, markets, quote mints, wallets, and per-quote spam filters, with CSV export for downstream analysis.
 
-Try the live demo: [`https://solana-trades-api.vybenetwork.com`](https://solana-trades-api.vybenetwork.com?utm_source=trades-api-readme&utm_medium=referral)
+Try the live demo: [https://solana-trades-api.vybenetwork.com](https://solana-trades-api.vybenetwork.com?utm_source=trades-api-readme&utm_medium=referral)
 
 Use this project as a reference implementation or starter kit for building Solana trade explorers, execution and flow analytics dashboards, and on-chain data products powered by Vybe’s high-performance Solana historical trade data API.
 
@@ -62,7 +62,7 @@ Then open **http://localhost:3000**, enter a token mint, and click **Fetch trade
 | `PORT`            | No       | HTTP server port                                                            | `3000`                                    |
 | `TUNNEL`          | No       | Set to `1` to run behind a Cloudflare Tunnel                               | `1`                                       |
 
-Get your API key at [`https://vybe.fyi/api-pricing`](https://vybe.fyi/api-pricing?utm_source=trades-api-readme&utm_medium=referral).
+Get your API key at [https://vybe.fyi/api-pricing](https://vybe.fyi/api-pricing?utm_source=trades-api-readme&utm_medium=referral).
 
 ---
 

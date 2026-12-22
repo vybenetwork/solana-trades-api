@@ -869,8 +869,10 @@ function buildTradesQueryForTable(pageOverride?: number): string {
   const params = buildTradesParamsBase();
   const limit = Number(limitSelect.value);
   if (Number.isFinite(limit)) params.set('limit', String(limit));
-  const page =
-    pageOverride != null ? Math.max(0, Math.trunc(pageOverride)) : Math.max(0, Math.trunc(Number(pageFromInput.value || '0')));
+  const page = Math.min(
+    9,
+    pageOverride != null ? Math.max(0, Math.trunc(pageOverride)) : Math.max(0, Math.trunc(Number(pageFromInput.value || '0')))
+  );
   params.set('page', String(page));
 
   const [sortField, sortDir] = (sortSelect.value || 'blockTime:desc').split(':');
@@ -2163,8 +2165,10 @@ async function onFetch(): Promise<void> {
     summaryLoading.hidden = false;
     summaryLoading.setAttribute('aria-hidden', 'false');
 
-    const pageFrom = parseIntOrUndefined(pageFromInput.value) ?? 0;
-    const pageTo = parseIntOrUndefined(pageToInput.value);
+    const maxTradePage = 9;
+    const pageFrom = Math.min(maxTradePage, parseIntOrUndefined(pageFromInput.value) ?? 0);
+    const pageToRaw = parseIntOrUndefined(pageToInput.value);
+    const pageTo = pageToRaw == null ? undefined : Math.min(maxTradePage, pageToRaw);
     const pages = (
       pageTo != null && pageTo > pageFrom ? Array.from({ length: pageTo - pageFrom }, (_, i) => pageFrom + i) : [pageFrom]
     ).slice(0, 10);
@@ -2280,11 +2284,12 @@ exportAllBtn.addEventListener('click', async () => {
     const maxPages = Math.min(10, Math.max(1, Math.trunc(Number(maxPagesInput.value || '10'))));
 
     // Export pulls pages starting from pageFrom.
-    const startPage = Math.max(0, Math.trunc(Number(pageFromInput.value || '0')));
+    const startPage = Math.min(9, Math.max(0, Math.trunc(Number(pageFromInput.value || '0'))));
     const all: VybeTrade[] = [];
 
     for (let i = 0; i < maxPages; i++) {
       const page = startPage + i;
+      if (page > 9) break;
       const qs = new URLSearchParams(query);
       qs.set('page', String(page));
       qs.set('limit', String(limit));

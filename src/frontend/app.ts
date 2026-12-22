@@ -2165,8 +2165,9 @@ async function onFetch(): Promise<void> {
 
     const pageFrom = parseIntOrUndefined(pageFromInput.value) ?? 0;
     const pageTo = parseIntOrUndefined(pageToInput.value);
-    const pages =
-      pageTo != null && pageTo > pageFrom ? Array.from({ length: pageTo - pageFrom }, (_, i) => pageFrom + i) : [pageFrom];
+    const pages = (
+      pageTo != null && pageTo > pageFrom ? Array.from({ length: pageTo - pageFrom }, (_, i) => pageFrom + i) : [pageFrom]
+    ).slice(0, 10);
     const queryLabel = pages.length > 1 ? `pages=${pageFrom}..${pageTo}` : `page=${pageFrom}`;
 
     const fetchGen = ++tradeFetchGeneration;
@@ -2276,7 +2277,7 @@ exportAllBtn.addEventListener('click', async () => {
   try {
     const query = buildTradesQueryForTable();
     const limit = Number(limitSelect.value) || 1000;
-    const maxPages = Math.max(1, Math.trunc(Number(maxPagesInput.value || '50')));
+    const maxPages = Math.min(10, Math.max(1, Math.trunc(Number(maxPagesInput.value || '10'))));
 
     // Export pulls pages starting from pageFrom.
     const startPage = Math.max(0, Math.trunc(Number(pageFromInput.value || '0')));
